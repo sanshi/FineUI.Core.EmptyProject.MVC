@@ -23,7 +23,7 @@ namespace FineUI.Core.EmptyProject.MVC.Controllers
         [ValidateAntiForgeryToken]
         public IActionResult btnHello_Click()
         {
-            Alert.Show("你好 FineUI！", MessageBoxIcon.Warning);
+            Alert.Show("你好 FineUI！", MessageBoxKind.Warning);
 
             return UIHelper.Result();
         }
@@ -41,11 +41,11 @@ namespace FineUI.Core.EmptyProject.MVC.Controllers
         {
             if (tbxUserName == "admin" && tbxPassword == "admin")
             {
-                ShowNotify("成功登录！", MessageBoxIcon.Success);
+                ShowNotify("成功登录！", MessageBoxKind.Success);
             }
             else
             {
-                ShowNotify("用户名或密码错误！", MessageBoxIcon.Error);
+                ShowNotify("用户名或密码错误！", MessageBoxKind.Error);
             }
 
             return UIHelper.Result();
